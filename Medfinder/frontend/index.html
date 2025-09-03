@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MedFinder - Find Medicine Anywhere</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">💊 MedFinder</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="medicines.html">Medicines</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html" class="btn">Sign Up</a>
+      <a href="admin.html" class="btn">Pharmacy Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Find Medicine <span class="highlight">Anywhere</span></h1>
+      <p>Compare prices, check availability, and locate the nearest pharmacies with the medicines you need.</p>
+
+      <div class="search-box">
+        <input id="medName" type="text" placeholder="Enter medicine name (e.g., Paracetamol 500mg)" />
+        <input id="locationInput" type="text" placeholder="Enter location or leave blank to use GPS" />
+        <button id="findBtn">Find Medicine</button>
+      </div>
+      <small id="searchMsg" style="display:block;margin-top:8px;color:#555;"></small>
+    </section>
+
+    <section class="features">
+      <h2>Why Choose MedFinder?</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>🔍 Smart Search</h3>
+          <p>Search by medicine name, generic name, or brand to find exactly what you need.</p>
+        </div>
+        <div class="card">
+          <h3>📍 Location-Based</h3>
+          <p>Find nearby pharmacies with real-time distance and availability information.</p>
+        </div>
+        <div class="card">
+          <h3>💰 Price Comparison</h3>
+          <p>Compare prices across different pharmacies to get the best deal for your medicines.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><b>500+</b><br/> Partner Pharmacies</div>
+      <div><b>10K+</b><br/> Medicines Listed</div>
+      <div><b>50K+</b><br/> Happy Users</div>
+      <div><b>24/7</b><br/> Live Updates</div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 MedFinder. Making healthcare accessible, one search at a time.</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>
