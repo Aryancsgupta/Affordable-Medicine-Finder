@@ -13,8 +13,8 @@ const addMedicine = asyncHandler(async (req, res) => {
   // 1. Check for existing medicine (same name AND manufacturer in the same store)
   const existingMedicine = await Medicine.findOne({
     store: req.store._id,
-    name: { $regex: new RegExp(^${name}$, 'i') }, 
-    manufacturer: { $regex: new RegExp(^${manufacturer}$, 'i') }, 
+    name: { $regex: new RegExp(`^${name}$`, 'i') }, 
+    manufacturer: { $regex: new RegExp(`^${manufacturer}$`, 'i') }, 
   });
 
   if (existingMedicine) {
